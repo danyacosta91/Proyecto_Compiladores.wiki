@@ -7,8 +7,6 @@ El lenguaje es inventado; Sin embargo es una combinación de C++ y LPP (Lenguaje
 Lo que se busca con el lenguaje es tener las fortalezas de C++, pero la simpleza de LPP. ¿Cómo se realiza esto?
 Pues básicamente es un lenguaje casi "hablado".
 
-
-
 # GUI
 ![GUI](https://dl.dropboxusercontent.com/u/18572948/COMPILEX/Compilex.png)
 ***

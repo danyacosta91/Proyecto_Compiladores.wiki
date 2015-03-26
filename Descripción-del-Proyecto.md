@@ -7,7 +7,7 @@ Dicho proyecto constará de dos fases, esta primera fase consiste en crear el an
 
   * Utilizar variables tipo entero, booleana, punto flotante y caracteres.
   * Permitir lectura y escritura de todos los tipos antes mencionados.
-  * Utilizar bloques de decisión e iteración como `for` y `switch` por ejemplo.
+  * Utilizar bloques de decisión e iteración como `for` y `while` por ejemplo.
   * Utilizar bloque de decisión tipo `switch` de Java.
   * Permitir la recursividad.
 

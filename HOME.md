@@ -9,6 +9,3 @@ Pues básicamente es un lenguaje casi "hablado".
 
 # GUI
 ![GUI](https://dl.dropboxusercontent.com/u/18572948/COMPILEX/Compilex.png)
-
-# Ejemplos
-[Ejemplos](https://github.com/danyacosta91/Proyecto_Compiladores/wiki/Ejemplo)

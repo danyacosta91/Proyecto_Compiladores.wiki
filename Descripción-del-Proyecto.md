@@ -23,14 +23,3 @@ Dicho proyecto constará de dos fases, esta primera fase consiste en crear el an
 **6.** Debe de ser capaz de reconocer y recuperarse de errores léxicos, errores de comentarios y errores sintácticos. Se deberá de imprimir la línea y columna donde fuerón encontrados cada uno de estos y una descripción clara y útil del mismo.
 
 ***
-**Requerimientos**
-
-  **1.** JRE (Sino lo tienes puedes ingresar a: [JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
-
-  **2.** JAR de este proyecto, que se proporciona en los recursos.
-
-***
-**Ejecutar**
-  * `java -jar <jar-file-name>.jar`
-
-***

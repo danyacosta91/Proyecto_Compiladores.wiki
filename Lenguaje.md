@@ -1,21 +1,21 @@
 # Tipos
-  * **INT** -> _INT_NUM_
-  * **CHAR** -> _CHAR_OPER_
-  * **BOOL** -> _BOOL_OPER_
-  * **DOUBLE** -> _DOUBLE_NUM_
+  * **INT** -> `_INT_NUM_`
+  * **CHAR** -> `_CHAR_OPER_`
+  * **BOOL** -> `_BOOL_OPER_`
+  * **DOUBLE** -> `_DOUBLE_NUM_`
 
 # Variables o Identificador
   * Las variables son denotadas por 1 o más letras o números; La primera **debe** ser una letra.
-  * **Ejemplo:** _SoyUnaVariable_
+  * **Ejemplo:** `SoyUnaVariable`
 
 # Declaraciones
   * Las declaraciones, como en todo lenguaje es una combinacion de **Tipo** + **Variable** + **;**
-  * **Ejemplo:** _INT_NUM SoyUnaVariable;_
+  * **Ejemplo:** `INT_NUM SoyUnaVariable;`
 
 # Asignaciones
   * Las asignaciones se realizan mediante una **Variable** o **Identificador = Variable** o **Identificador** o una instancia de un **Tipo**
-  * **Ejemplo:** _SoyUnaVariable = 12;_
-  * **Ejemplo:** _SoyUnaVariable = OtraVariable;_
+  * **Ejemplo:** `SoyUnaVariable = 12;`
+  * **Ejemplo:** `SoyUnaVariable = OtraVariable;`
 
 # Ciclos
 Los ciclos se manejan 2: **FOR** y **WHILE**

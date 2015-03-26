@@ -64,7 +64,7 @@
    **Ejemplo:** `MAIN  statement END_MAIN`
 
 ### Comentarios
-   Los comentarios son necesarios en todo lenguaje para ir documentando lo realizado, en este caso se usarán "{" para iniciar el comentario y "}" para finalizarlo.
+   Los comentarios son necesarios en todo lenguaje para ir documentando lo realizado, en este caso se usarán **{** para iniciar el comentario y **}** para finalizarlo.
 
    **Ejemplo:** `{ soy un comentario }`
 ***

@@ -1,4 +1,6 @@
-![LOGO](https://dl.dropboxusercontent.com/u/18572948/COMPILEX/Logo.png) _un compilador a tu medida._
+![LOGO](https://dl.dropboxusercontent.com/u/18572948/COMPILEX/Logo.png) 
+
+_un compilador a tu medida._
 
 # Lenguaje
 El lenguaje es inventado; Sin embargo es una combinación de C++ y LPP (Lenguaje Para Principiantes).

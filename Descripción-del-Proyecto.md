@@ -5,11 +5,11 @@ Dicho proyecto constará de dos fases, esta primera fase consiste en crear el an
 
 **1.** Desarrollo de una gramática que reconozca programas en un lenguaje inventado por los estudiantes, con las siguiente características:
 
-* Utilizar variables tipo entero, booleana, punto flotante y caracteres.
-* Permitir lectura y escritura de todos los tipos antes mencionados.
-* Utilizar bloques de decisión e iteración como `for` y `if` por ejemplo.
-* Utilizar bloque de decisión tipo `switch` de Java.
-* Permitir la recursividad.
+  * Utilizar variables tipo entero, booleana, punto flotante y caracteres.
+  * Permitir lectura y escritura de todos los tipos antes mencionados.
+  * Utilizar bloques de decisión e iteración como `for` y `if` por ejemplo.
+  * Utilizar bloque de decisión tipo `switch` de Java.
+  * Permitir la recursividad.
 
 **2.** El programa debe de tener un cuerpo principal (**main**).
 

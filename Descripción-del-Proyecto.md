@@ -1,4 +1,3 @@
-**Descripción**
 
 En este proyecto se implementa un compilador que permita generar código ensamblador para un procesador MIPS R2000, a partir de programas escritos en un lenguaje inédito creado por nuestra propia cuenta. Para la creación de dicho compilador se utilizará el lenguaje Java junto a los generadores JFlex y CUP. 
 
@@ -12,11 +11,11 @@ Dicho proyecto constará de dos fases, esta primera fase consiste en crear el an
 * Utilizar bloque de decisión tipo `switch` de Java.
 * Permitir la recursividad.
 
-**2.** El programa debe de tener un cuerpo principal (main).
+**2.** El programa debe de tener un cuerpo principal (**main**).
 
 **3.** El analizador sintáctico deberá de crear un **AST (Árboles de Sintaxis Abstracta)**, el cual se utilizará en las siguientes fases del proceso de compilación.
 
-**4.** Se debe de manejar la precedencia de los operadores aritméticos, relacionales y lógicos.
+**4.** Se debe de manejar la precedencia de los operadores aritméticos (`+`, `-`, `*`, `/`, etc.), relacionales (`>`, `<`, `>=`, `=`, etc.) y lógicos (`AND`, `OR`, `NOT`).
 
 **5.** Permitir la inclusión de comentarios.
 

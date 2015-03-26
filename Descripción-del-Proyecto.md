@@ -14,7 +14,7 @@ Dicho proyecto constará de dos fases, esta primera fase consiste en crear el an
 
 **2.** El programa debe de tener un cuerpo principal (main).
 
-**3.** El analizador sintáctico deberá de crear un AST (), el cual se utilizará en las siguientes fases del proceso de compilación.
+**3.** El analizador sintáctico deberá de crear un **AST (Árboles de Sintaxis Abstracta)**, el cual se utilizará en las siguientes fases del proceso de compilación.
 
 **4.** Se debe de manejar la precedencia de los operadores aritméticos, relacionales y lógicos.
 

@@ -58,4 +58,8 @@
 
    **Ejemplo:** `PROCEDURE tmp BEGIN_PROCEDURE statement END_PROCEDURE`
 
+### Clase Principal
+   La clase principal de un programa será declarada de la siguiente forma.
+
+   **Ejemplo:** `MAIN  statement END_MAIN`
 ***

@@ -59,7 +59,12 @@
    **Ejemplo:** `PROCEDURE tmp BEGIN_PROCEDURE statement END_PROCEDURE`
 
 ### Clase Principal
-   La clase principal de un programa será declarada de la siguiente forma.
+   La clase principal de un programa se declarará de una manera fácil.
 
    **Ejemplo:** `MAIN  statement END_MAIN`
+
+### Comentarios
+   Los comentarios son necesarios en todo lenguaje para ir documentando lo realizado, en este caso se usarán "{" para iniciar el comentario y "}" para finalizarlo.
+
+   **Ejemplo:** `{ soy un comentario }`
 ***

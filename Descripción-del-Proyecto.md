@@ -1,5 +1,4 @@
 **Descripción**
-***
 En este proyecto se implementa un compilador que permita generar código ensamblador para un procesador MIPS R2000, a partir de programas escritos en un lenguaje inédito creado por nuestra propia cuenta. Para la creación de dicho compilador se utilizará el lenguaje Java junto a los generadores JFlex y CUP. 
 
 Dicho proyecto constará de dos fases, esta primera fase consiste en crear el analizador léxico y sintáctico del compilador, para lo cual se considerarón los siguientes puntos:
@@ -20,9 +19,8 @@ Dicho proyecto constará de dos fases, esta primera fase consiste en crear el an
 **Requerimientos**
   1. JRE (Sino lo tienes puedes ingresar a: [JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
   2. JAR de este proyecto, que se proporciona en los recursos.
-
-**Ejecutar**
 ***
+**Ejecutar**
   * `java -jar <jar-file-name>.jar`
 
 ***

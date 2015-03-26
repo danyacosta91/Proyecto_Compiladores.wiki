@@ -5,38 +5,52 @@
   * **DOUBLE** -> `_DOUBLE_NUM_`
 
 ### Variables o Identificador
-  * Las variables son denotadas por 1 o más letras o números; La primera **debe** ser una letra.
-  * **Ejemplo:** `SoyUnaVariable`
+   Las variables son denotadas por 1 o más letras o números; La primera **debe** ser una letra.
+
+**Ejemplo:** `SoyUnaVariable`
 
 ### Declaraciones
-  * Las declaraciones, como en todo lenguaje es una combinacion de **Tipo** + **Variable** + **;**
-  * **Ejemplo:** `INT_NUM SoyUnaVariable;`
+   Las declaraciones, como en todo lenguaje es una combinacion de **Tipo** + **Variable** + **;**
+   
+**Ejemplo:** `INT_NUM SoyUnaVariable;`
 
 ### Asignaciones
-  * Las asignaciones se realizan mediante una **Variable** o **Identificador = Variable** o **Identificador** o una instancia de un **Tipo**
-  * **Ejemplo:** `SoyUnaVariable = 12;`
-  * **Ejemplo:** `SoyUnaVariable = OtraVariable;`
+   Las asignaciones se realizan mediante una **Variable** o **Identificador = Variable** o **Identificador** o una instancia de un **Tipo**
+   
+**Ejemplo:** `SoyUnaVariable = 12;`
+
+**Ejemplo:** `SoyUnaVariable = OtraVariable;`
 
 ### Ciclos
-Los ciclos se pueden manejan 2 categorías: **FOR** y **WHILE**
-**FOR**
-  * El ciclo FOR, está compuesto de la misma forma de C++.
-  * **Ejemplo:** `FOR (INT_NUM tmp = 3; tmp > 12; tmp++) BEGIN_FOR statement END_FOR`
+   Los ciclos se pueden manejan 2 categorías: **FOR** y **WHILE**
 
-**WHILE**
-  * El ciclo WHILE, está compuesto de la misma forma de C++.
-  * **Ejemplo:** `WHILE (tmp = 3) BEGIN_WHILE statement END_WHILE`
+* **FOR**
+
+   El ciclo FOR, está compuesto de la misma forma de C++.
+   
+   **Ejemplo:** `FOR (INT_NUM tmp = 3; tmp > 12; tmp++) BEGIN_FOR statement END_FOR`
+
+* **WHILE**
+   
+   El ciclo WHILE, está compuesto de la misma forma de C++.
+
+   **Ejemplo:** `WHILE (tmp = 3) BEGIN_WHILE statement END_WHILE`
 
 ### Condiciones
-Los condiciones se pueden manejan 2 categorías: **IF** y **SWITCH** (SELECT_CASE)
+   Los condiciones se pueden manejan 2 categorías: **IF** y **SWITCH** (SELECT_CASE)
+   
+* **IF**
 
-**IF**
-  * El ciclo IF, está compuesto de la misma forma de C++.
-  * **Ejemplo:** `IF (tmp = 3) IF_THEN statement END_IF`
-  * **Ejemplo:** `IF (tmp = 3) IF_THEN statement ELSE_IF statement END_IF`
+   El ciclo IF, está compuesto de la misma forma de C++.
 
-**SELECT_CASE**
-  * El ciclo SELECT_CASE, está compuesto de la misma forma que el switch C++.
-  * **Ejemplo:** `SELECT_CASE (tmp = 3) BEGIN_SELECT_CASE statement END_SELECT_CASE`
+   **Ejemplo:** `IF (tmp = 3) IF_THEN statement END_IF`
+
+   **Ejemplo:** `IF (tmp = 3) IF_THEN statement ELSE_IF statement END_IF`
+
+* **SELECT_CASE**
+
+   El ciclo SELECT_CASE, está compuesto de la misma forma que el switch C++.
+
+   **Ejemplo:** `SELECT_CASE (tmp = 3) BEGIN_SELECT_CASE statement END_SELECT_CASE`
 
 ***

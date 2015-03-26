@@ -4,11 +4,28 @@
   * **BOOL** -> _BOOL_OPER_
   * **DOUBLE** -> _DOUBLE_NUM_
 
-# Variables
+# Variables o Identificador
   * Las variables son denotadas por 1 o más letras o números; La primera **debe** ser una letra.
+  * **Ejemplo:** _SoyUnaVariable_
 
 # Declaraciones
+  * Las declaraciones, como en todo lenguaje es una combinacion de **Tipo** + **Variable** + **;**
+  * **Ejemplo:** _INT_NUM SoyUnaVariable;_
+
 # Asignaciones
+  * Las asignaciones se realizan mediante una **Variable** o **Identificador = Variable** o **Identificador** o una instancia de un **Tipo**
+  * **Ejemplo:** _SoyUnaVariable = 12;_
+  * **Ejemplo:** _SoyUnaVariable = OtraVariable;_
+
 # Ciclos
+Los ciclos se manejan 2: **FOR** y **WHILE**
+## FOR
+  * El ciclo FOR, está compuesto de la misma forma de C++.
+  * **Ejemplo:** _**FOR** (INT_NUM tmp = 3; tmp > 12; tmp++) **BEGIN_FOR**_
+
+## WHILE
+
 # Condiciones
+
+
 ***

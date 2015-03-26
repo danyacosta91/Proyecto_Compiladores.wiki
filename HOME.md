@@ -2,7 +2,7 @@
 
 _un compilador a tu medida._
 
-**COMPILEX** es un lenguaje de programación inédito creado totalmente sólo para efectos de este proyecto, el cual trata de crear un compilador pasando por sus diferentes fases. Para conocer más acerca de los detalles:
+**COMPILEX** es un lenguaje de programación inédito creado totalmente sólo para efectos de este proyecto. Dicho proyecto tiene como objetivo principal el crear un compilador pasando por sus diferentes fases. Para conocer más acerca de los detalles:
 
 * [Descripción del Proyecto](https://github.com/danyacosta91/Proyecto_Compiladores/wiki/Descripci%C3%B3n-del-Proyecto)
 

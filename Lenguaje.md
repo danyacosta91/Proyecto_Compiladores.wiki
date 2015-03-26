@@ -53,4 +53,9 @@
 
    **Ejemplo:** `SELECT_CASE (tmp = 3) BEGIN_SELECT_CASE statement END_SELECT_CASE`
 
+### Procedimientos
+   Los procedimientos o funciones son declaradas de la siguiente forma.
+
+   **Ejemplo:** `PROCEDURE tmp BEGIN_PROCEDURE statement END_PROCEDURE`
+
 ***

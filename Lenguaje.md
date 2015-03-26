@@ -21,7 +21,7 @@
 Los ciclos se manejan 2: **FOR** y **WHILE**
 ## FOR
   * El ciclo FOR, está compuesto de la misma forma de C++.
-  * **Ejemplo:** _**FOR** (INT_NUM tmp = 3; tmp > 12; tmp++) **BEGIN_FOR**_
+  * **Ejemplo:** `**FOR** (INT_NUM tmp = 3; tmp > 12; tmp++) **BEGIN_FOR**`
 
 ## WHILE
 
